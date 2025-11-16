@@ -1,0 +1,19 @@
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.task-item input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #666;
+}
